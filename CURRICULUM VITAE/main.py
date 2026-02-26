@@ -15,7 +15,7 @@ la programmation et l’analyse géographique, je m’intéresse particulièreme
 st.header("Compétences")
 
 st.markdown("""
-- Word, Excel, PowerPoint
+- Suite office
 - AutoCAD
 - Cartographie numérique et analyse spatiale (SIG : ArcGIS, QGIS)
 - Collecte et gestion de données géographiques (GPS, QField)
@@ -39,9 +39,9 @@ st.markdown("""
 st.header("Formation")
 
 st.markdown("""
-- *BTS Géomatique* — CEDT (Centre d’Entrepreneuriat et de Développement Technique) — **En cours**  
-- *Baccalauréat Littéraire — Série L2* : CEM Joseph Correa — 2023/2024  
-- *BFEM* : CEM Birkama/Goudomp — 2022/2023
+- *BTS Géomatique* 
+- *Baccalauréat  *   
+- *BFEM* 
 """)
 
 st.header("Expérience professionnelle")
@@ -49,6 +49,14 @@ st.header("Expérience professionnelle")
 st.markdown("""
 - *Stagiaire — Direction de la Gestion et de la Planification des Ressources en Eau (DGPRE)*  
   Diamniadio — **Juillet 2025 / Août 2025**
+
+  **Missions effectuées :**
+  - Participation à la collecte et à l’analyse des données hydrologiques.
+  - Contribution à l’élaboration de rapports techniques sur la gestion des ressources en eau.
+  - Appui au suivi des projets de planification et de gestion intégrée des ressources en eau (GIRE).
+  - Mise à jour et organisation des bases de données hydrauliques.
+  - Participation aux réunions techniques et rédaction de comptes rendus.
+  - Appui aux études relatives à l’évaluation et à la préservation des ressources en eau.
 """)
 
 
@@ -59,8 +67,13 @@ st.write(
 Mettre mes compétences en pratique dans le domaine de la géomatique et de l’analyse spatiale afin de contribuer à des projets d’aménagement du territoire, de protection de l’environnement et de gestion durable des ressources naturelles.
 """
 )
-
 st.sidebar.title("Mama Konaté FATY")
 st.sidebar.write("Technicienne supérieure en Géomatique")
 st.sidebar.write("📧 mamakonatef@gmail.com")
 st.sidebar.write("📍 Guédiawaye, Dakar - Sénégal")
+
+st.sidebar.markdown("---")
+st.sidebar.subheader("Langues")
+st.sidebar.write("• Français : Courant")
+st.sidebar.write("• Anglais : Intermédiaire")
+st.sidebar.write("• Wolof : Courant")
