@@ -39,11 +39,10 @@ st.markdown("""
 st.header("Formation")
 
 st.markdown("""
-- *BTS Géomatique* 
-- *Baccalauréat  *   
-- *BFEM* 
+- *BTS Géomatique*  
+- *Baccalauréat*  
+- *BFEM*  
 """)
-
 st.header("Expériences professionnelles")
 
 st.markdown("""
