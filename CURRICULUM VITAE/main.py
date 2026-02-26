@@ -44,7 +44,7 @@ st.markdown("""
 - *BFEM* 
 """)
 
-st.header("Expérience professionnelle")
+st.header("Expériences professionnelles")
 
 st.markdown("""
 - *Stagiaire — Direction de la Gestion et de la Planification des Ressources en Eau (DGPRE)*  
