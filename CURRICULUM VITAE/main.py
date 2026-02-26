@@ -36,7 +36,7 @@ st.markdown("""
 """)
 
 
-st.header("Formation")
+st.header("Formations")
 
 st.markdown("""
 - *BTS Géomatique*  
